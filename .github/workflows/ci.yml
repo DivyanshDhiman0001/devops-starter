@@ -1,3 +1,4 @@
+
 name: CI/CD
 
 on:
@@ -7,7 +8,7 @@ on:
     branches: [main]
 
 env:
-  IMAGE_NAME: ghcr.io/${{ github.repository }}
+  IMAGE_NAME: ghcr.io/divyanshdhiman0001/devops-starter
 
 jobs:
   test:
